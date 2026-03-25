@@ -1,0 +1,25 @@
+# Local auth / secrets
+.access-token
+.env
+.env.*
+vapid.json
+push-subscriptions.json
+sessions.json
+
+# Runtime artifacts
+server.log
+*.log
+*.pid
+
+# Local TLS materials
+certs/
+*.key
+*.crt
+*.csr
+*.srl
+*.pem
+*.p12
+
+# Dependencies / OS noise
+node_modules/
+.DS_Store
